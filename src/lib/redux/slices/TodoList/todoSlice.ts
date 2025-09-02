@@ -1,6 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
 import type { PayloadAction } from "@reduxjs/toolkit";
-import type { RootState } from "../../store";
 
 interface Todo {
   id: string;
@@ -39,10 +38,3 @@ const todoSlice = createSlice({
 
 export const { addTodo, toggleTodo, removeTodo } = todoSlice.actions;
 export default todoSlice.reducer;
-
-// Selectors
-export const selectTodos = (state: RootState) => state.todoList.items;
-export const selectActiveTodos = (state: RootState) =>
-  state.todoList.items.filter((t) => !t.completed);
-export const selectCompletedTodos = (state: RootState) =>
-  state.todoList.items.filter((t) => t.completed);

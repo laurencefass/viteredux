@@ -1,6 +1,7 @@
 import { useSelector, useDispatch } from "react-redux";
-import { increment, decrement, incrementByAmount, selectCount } from "../../redux/slices/Counter/counterSlice";
-import type { AppDispatch } from "../../redux/store";
+import { increment, decrement, incrementByAmount } from "@/lib/redux/slices/Counter/counterSlice";
+import { selectCount } from "@/lib/redux/slices/Counter/counterSelector";
+import type { AppDispatch } from "@/lib/redux/store";
 
 import "./counter.css";
 

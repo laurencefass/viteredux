@@ -1,4 +1,5 @@
-import { selectTodos, addTodo, toggleTodo, removeTodo } from "@/lib/redux/slices/TodoList/todoSlice";
+import { addTodo, toggleTodo, removeTodo } from "@/lib/redux/slices/TodoList/todoSlice";
+import { selectTodos } from "@/lib/redux/slices/TodoList/todoSelector";
 import { AppDispatch } from "@/lib/redux/store";
 import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
