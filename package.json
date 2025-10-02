@@ -9,12 +9,12 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test:ui": "vitest --ui --open false",
-    "madge:circular": "madge --ts-config tsconfig.json --circular --extensions ts,tsx src",
-    "madge:orphans": "madge --ts-config tsconfig.json --orphans --extensions ts,tsx src",
-    "madge:unresolved": "madge --ts-config tsconfig.json --warning --extensions ts,tsx src",
-    "madge:graph": "madge --ts-config tsconfig.json --image madge-graph.svg --extensions ts,tsx src",
-    "dep:validate": "depcruise src --validate",
-    "dep:graph": "depcruise src --output-type dot | dot -T svg > depcruise-graph.svg"
+    "madge:circular": "madge --ts-config tsconfig.json --circular --extensions ts,tsx",
+    "madge:orphans": "madge --ts-config tsconfig.json --orphans --extensions ts,tsx",
+    "madge:unresolved": "madge --ts-config tsconfig.json --warning --extensions ts,tsx",
+    "madge:graph": "madge --ts-config tsconfig.json --image madge-graph.svg --extensions ts,tsx",
+    "dep:validate": "depcruise --validate",
+    "dep:graph": "sh -c 'depcruise --output-type dot \"$@\" | dot -Tsvg -o depcruise-graph.svg' --"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.8.2",
@@ -37,6 +37,8 @@
     "globals": "^16.3.0",
     "jsdom": "^26.1.0",
     "madge": "^8.0.0",
+    "ts-morph": "^27.0.0",
+    "tsx": "^4.20.5",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.39.1",
     "vite": "^7.1.2",
